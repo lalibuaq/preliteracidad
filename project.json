@@ -1,0 +1,44 @@
+{
+  "title": "Espanol_Sesion3",
+  "date": "14/02/23",
+  "description": {
+    "es": ""
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "tseltal_sesion3Ten.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 14,
+  "mediaFiles": 18,
+  "totalSize": 451719,
+  "files": [
+    "2_2_zopilote_v1_9feb-resized.jpg",
+    "2_3_perico_v1_9feb-resized.jpg",
+    "2_4_paloma_v1_9feb-resized.jpg",
+    "2_6_mariposa_v1_9feb-resized.jpg",
+    "2_7_pato_v1_10feb-resized.jpg",
+    "2_8_colibri_v1_10feb-resized.jpg",
+    "colibri.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "mariposa.mp3",
+    "paloma.mp3",
+    "pato.mp3",
+    "perico.mp3",
+    "portada3_esp-resized.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tseltal_sesion3Ten.jclic",
+    "tseltal_sesion3Ten.jclic.js",
+    "zopilote.mp3"
+  ]
+}
